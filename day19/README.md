@@ -20,7 +20,7 @@ Xem [three-option-design-sheet.md](three-option-design-sheet.md) để đọc Co
 | B | AI dựng bản nháp; người học chỉnh và duyệt | [Mở prototype, chọn B](index.html) |
 | C | AI chủ động cảnh báo; người học xem căn cứ và quyết định | [Mở prototype, chọn C](index.html) |
 
-Ba option dùng chung đề, bài mẫu, bản nháp, nhiệm vụ và kiểu giao diện. [Prototype link](prototype-link.md) sẽ cập nhật khi có URL công khai.
+Ba option dùng chung đề, bài mẫu, bản nháp, nhiệm vụ và kiểu giao diện. [Mở bản công khai trên GitHub Pages](https://dvhuy2005.github.io/K5-L3A-Day17-19-AI-Tutor-Problem-Discovery/day19/); xem thêm [prototype-link.md](prototype-link.md).
 
 ## 4. Đóng góp
 
